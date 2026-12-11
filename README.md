@@ -2,15 +2,15 @@
 <p>I live in Beijing/Tianjin, China. A developer who loves open source!</p>
 <p>
 ⭐️ Star&nbsp<a href="https://github.com/wangdaodao/wangdaodao">my homepage</a>
-will be updated automatically, last updated: (UTC+8) 2026-12-11 07:53.</p>
-<img width="100%" align="center" src="https://raw.githubusercontent.com/wangdaodao/wangdaodao/output/github-contribution-grid-snake.svg?t=1796946830221" alt="contributions snake" />
+will be updated automatically, last updated: (UTC+8) 2026-12-11 22:30.</p>
+<img width="100%" align="center" src="https://raw.githubusercontent.com/wangdaodao/wangdaodao/output/github-contribution-grid-snake.svg?t=1796999447171" alt="contributions snake" />
 <h2>📝 Hitokoto</h2>
-<blockquote>待到秋来九月八，我花开后百花杀。—— 黄巢</blockquote>
+<blockquote>已经无法回到过去了。也不知道将来会是什么模样。—— 佚名</blockquote>
 <h2>🌈 Daily Bing Wallpaper</h2>
-<a href="https://www.bing.com/search?q=fallow+deer&amp;form=hpcapt&amp;filters=HpDate%3a%2220261210_0800%22" rel="nofollow">
-  <img width="100%" align="center" src="https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp" alt="Breath of the wild" />
+<a href="https://www.bing.com/search?q=international+mountain+day&amp;form=hpcapt&amp;filters=HpDate%3a%2220261211_0800%22" rel="nofollow">
+  <img width="100%" align="center" src="https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp" alt="Celebrating nature&#39;s giants" />
   <br  />
-  <em>Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)</em>
+  <em>Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)</em>
 </a>
 <h2>📚 My Blog posts ...</h2>
 <ol>
